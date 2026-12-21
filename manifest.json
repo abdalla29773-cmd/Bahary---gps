@@ -1,0 +1,32 @@
+{
+  "id": "bahri-gps-app",
+  "name": "GPS بحري - ملاحة وصيد",
+  "short_name": "GPS بحري",
+  "description": "تطبيق الملاحة البحرية وتحديد المواقع والأعماق للصيادين",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07131f",
+  "theme_color": "#091829",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
